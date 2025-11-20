@@ -1,0 +1,38 @@
+amal farigh main() {
+
+    bnao x = 10;
+    bnao y = 20.5;
+    bnao z = 3e+5;
+
+    dikhao "Initial values:";
+    dikhao x;
+    dikhao y;
+    dikhao z;
+
+    agar (x == y) {
+        dikhao "x aur y barabar hain";
+    }
+    wrnaagr (x == 10) {
+        dikhao "x ki value 10 hai";
+    }
+    wrna {
+        dikhao "koi condition true nahi hui";
+    }
+
+    jabtak (x < 15) {
+        dikhao x;
+        x++;
+
+        agar (x == 13) {
+            torhdo;   
+        }
+    }
+
+    y += 5;
+    y -= 2;
+
+    dikhao "Final y:";
+    dikhao y;
+
+    yelo 0;   
+}
